@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baywood Exterminating | Expert Pest Control Since 1947</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --forest-deep: #1a3a2e;
+            --forest-mid: #2d5a4a;
+            --sage: #7a9d8c;
+            --cream: #f7f4ed;
+            --terracotta: #d4764f;
+            --sand: #e8dcc4;
+            --charcoal: #2c3531;
+            --white: #ffffff;
+        }
+
+```
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Instrument Sans', sans-serif;
+        color: var(--charcoal);
+        background: var(--cream);
+        line-height: 1.6;
+        overflow-x: hidden;
+    }
+
+    /* Navigation */
+    nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: rgba(247, 244, 237, 0.95);
+        backdrop-filter: blur(10px);
+        z-index: 1000;
+        border-bottom: 1px solid rgba(42, 58, 73, 0.1);
+    }
+
+    .nav-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 1.5rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-family: 'DM Serif Display', serif;
+        font-size: 1.8rem;
+        color: var(--forest-deep);
+        font-weight: 400;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 3rem;
+        list-style: none;
+    }
+
+    .nav-links a {
+        color: var(--charcoal);
+        text-decoration: none;
+        font-size: 0.95rem;
+        font-weight: 500;
+        transition: color 0.3s;
+        letter-spacing: 0.3px;
+    }
+
+    .nav-links a:hover {
+        color: var(--terracotta);
+    }
+
+    .nav-cta {
+        background: var(--forest-deep);
+        color: var(--cream);
+        padding: 0.75rem 2rem;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s;
+        font-size: 0.9rem;
+        letter-spacing: 0.5px;
+    }
+
+    .nav-cta:hover {
+        background: var(--terracotta);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(212, 118, 79, 0.3);
+    }
+
+    /* Hero Section */
+    .hero {
+        margin-top: 100px;
+        min-height: 90vh;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 4rem;
+        max-width: 1400px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 4rem 2rem;
+        position: relative;
+    }
+
+    .hero::before {
+        content: '';
+        position: absolute;
+        top: -100px;
+        right: -200px;
+        width: 600px;
+        height: 600px;
+        background: radial-gradient(circle, rgba(122, 157, 140, 0.15) 0%, transparent 70%);
+        border-radius: 50%;
+        z-index: -1;
+        animation: float 20s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translate(0, 0) scale(1); }
+        50% { transform: translate(-30px, 30px) scale(1.05); }
+    }
+
+    .hero-content h1 {
+        font-family: 'DM Serif Display', serif;
+        font-size: 4.5rem;
+        line-height: 1.1;
+        color: var(--white);
+        margin-bottom: 1.5rem;
+        font-weight: 400;
+        animation: fadeInUp 0.8s ease-out;
+        text-shadow: 0 2px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .hero-content .subtitle {
+        font-size: 1.3rem;
+        color: var(--sand);
+        margin-bottom: 2rem;
+        font-weight: 400;
+        line-height: 1.7;
+        animation: fadeInUp 0.8s ease-out 0.2s backwards;
+    }
+
+    .hero-stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        margin-bottom: 3rem;
+        animation: fadeInUp 0.8s ease-out 0.4s backwards;
+    }
+
+    .stat {
+        border-left: 3px solid var(--terracotta);
+        padding-left: 1rem;
+    }
+
+    .stat-number {
+        font-family: 'DM Serif Display', serif;
+        font-size: 3rem;
+        color: var(--white);
+        display: block;
+    }
+
+    .stat-label {
+        font-size: 0.85rem;
+        color: var(--sage);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-weight: 600;
+    }
+
+    .hero-buttons {
+        display: flex;
+        gap: 1.5rem;
+        animation: fadeInUp 0.8s ease-out 0.6s backwards;
+    }
+
+    .btn-primary, .btn-secondary {
+        padding: 1.1rem 2.5rem;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s;
+        font-size: 1rem;
+        letter-spacing: 0.5px;
+        display: inline-block;
+    }
+
+    .btn-primary {
+        background: var(--forest-deep);
+        color: var(--cream);
+    }
+
+    .btn-primary:hover {
+        background: var(--terracotta);
+        transform: translateY(-3px);
+        box-shadow: 0 10px 30px rgba(212, 118, 79, 0.3);
+    }
+
+    .btn-secondary {
+        background: transparent;
+        color: var(--forest-deep);
+        border: 2px solid var(--forest-deep);
+    }
+
+    .btn-secondary:hover {
+        background: var(--forest-deep);
+        color: var(--cream);
+    }
+
+    .hero-image {
+        position: relative;
+        animation: fadeInRight 1s ease-out 0.4s backwards;
+    }
+
+    @keyframes fadeInRight {
+        from {
+            opacity: 0;
+            transform: translateX(50px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    .hero-image-container {
+        position: relative;
+        border-radius: 30px;
+        overflow: hidden;
+        box-shadow: 0 30px 80px rgba(26, 58, 46, 0.2);
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: 600px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .hero-badge {
+        position: absolute;
+        bottom: 30px;
+        right: 30px;
+        background: var(--white);
+        padding: 2rem;
+        border-radius: 20px;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+        text-align: center;
+        animation: pulse 3s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.05); }
+    }
+
+    .hero-badge-number {
+        font-family: 'DM Serif Display', serif;
+        font-size: 3rem;
+        color: var(--terracotta);
+        display: block;
+        line-height: 1;
+    }
+
+    .hero-badge-text {
+        font-size: 0.9rem;
+        color: var(--forest-deep);
+        font-weight: 600;
+        margin-top: 0.5rem;
+    }
+
+    /* Services Section */
+    .services {
+        background: var(--forest-deep);
+        color: var(--cream);
+        padding: 8rem 2rem;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .services::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: 
+            radial-gradient(circle at 20% 50%, rgba(122, 157, 140, 0.1) 0%, transparent 50%),
+            radial-gradient(circle at 80% 80%, rgba(212, 118, 79, 0.1) 0%, transparent 50%);
+        pointer-events: none;
+    }
+
+    .section-header {
+        text-align: center;
+        margin-bottom: 5rem;
+        position: relative;
+    }
+
+    .section-label {
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        color: var(--sage);
+        margin-bottom: 1rem;
+        font-weight: 600;
+    }
+
+    .section-title {
+        font-family: 'DM Serif Display', serif;
+        font-size: 3.5rem;
+        margin-bottom: 1.5rem;
+        font-weight: 400;
+    }
+
+    .section-description {
+        font-size: 1.2rem;
+        max-width: 700px;
+        margin: 0 auto;
+        opacity: 0.9;
+        line-height: 1.8;
+    }
+
+    .services-grid {
+        max-width: 1400px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.5rem;
+        position: relative;
+    }
+
+    .service-card {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 25px;
+        padding: 3rem;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        cursor: pointer;
+    }
+
+    .service-card:hover {
+        transform: translateY(-10px);
+        background: rgba(255, 255, 255, 0.08);
+        border-color: var(--terracotta);
+        box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    .service-icon {
+        width: 70px;
+        height: 70px;
+        background: linear-gradient(135deg, var(--terracotta), var(--sage));
+        border-radius: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 2rem;
+        font-size: 2rem;
+        transition: transform 0.3s;
+    }
+
+    .service-card:hover .service-icon {
+        transform: rotate(5deg) scale(1.1);
+    }
+
+    .service-title {
+        font-family: 'DM Serif Display', serif;
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+        color: var(--white);
+        font-weight: 400;
+    }
+
+    .service-description {
+        color: var(--sand);
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+        line-height: 1.7;
+    }
+
+    .service-link {
+        color: var(--terracotta);
+        text-decoration: none;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 0.95rem;
+        letter-spacing: 0.5px;
+    }
+
+    .service-link:hover {
+        gap: 1rem;
+    }
+
+    /* Why Choose Section */
+    .why-choose {
+        padding: 8rem 2rem;
+        background: var(--cream);
+    }
+
+    .why-grid {
+        max-width: 1400px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5rem;
+        align-items: center;
+    }
+
+    .why-content h2 {
+        font-family: 'DM Serif Display', serif;
+        font-size: 3.5rem;
+        color: var(--forest-deep);
+        margin-bottom: 2rem;
+        font-weight: 400;
+    }
+
+    .why-features {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .feature {
+        display: flex;
+        gap: 1.5rem;
+        align-items: flex-start;
+    }
+
+    .feature-icon {
+        width: 60px;
+        height: 60px;
+        background: var(--forest-deep);
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        color: var(--cream);
+        font-size: 1.5rem;
+    }
+
+    .feature-content h3 {
+        font-size: 1.4rem;
+        color: var(--forest-deep);
+        margin-bottom: 0.5rem;
+        font-weight: 600;
+    }
+
+    .feature-content p {
+        color: var(--forest-mid);
+        line-height: 1.7;
+    }
+
+    .why-image {
+        position: relative;
+    }
+
+    .why-image-main {
+        border-radius: 30px;
+        overflow: hidden;
+        box-shadow: 0 30px 80px rgba(26, 58, 46, 0.15);
+    }
+
+    .why-image-main img {
+        width: 100%;
+        height: 600px;
+        object-fit: cover;
+    }
+
+    .experience-badge {
+        position: absolute;
+        top: 40px;
+        left: -30px;
+        background: var(--terracotta);
+        color: var(--white);
+        padding: 2.5rem;
+        border-radius: 20px;
+        box-shadow: 0 20px 50px rgba(212, 118, 79, 0.4);
+        text-align: center;
+        z-index: 10;
+    }
+
+    .experience-badge-years {
+        font-family: 'DM Serif Display', serif;
+        font-size: 4rem;
+        display: block;
+        line-height: 1;
+    }
+
+    .experience-badge-text {
+        font-size: 1rem;
+        font-weight: 600;
+        margin-top: 0.5rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    /* Testimonials */
+    .testimonials {
+        background: var(--sand);
+        padding: 8rem 2rem;
+    }
+
+    .testimonials-container {
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+
+    .testimonial-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.5rem;
+        margin-top: 4rem;
+    }
+
+    .testimonial-card {
+        background: var(--white);
+        padding: 3rem;
+        border-radius: 25px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+        position: relative;
+        transition: transform 0.3s;
+    }
+
+    .testimonial-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+    }
+
+    .testimonial-stars {
+        color: var(--terracotta);
+        font-size: 1.3rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .testimonial-text {
+        font-size: 1.05rem;
+        line-height: 1.8;
+        color: var(--charcoal);
+        margin-bottom: 2rem;
+    }
+
+    .testimonial-author {
+        font-weight: 600;
+        color: var(--forest-deep);
+        font-size: 1rem;
+    }
+
+    .testimonial-location {
+        color: var(--forest-mid);
+        font-size: 0.9rem;
+        margin-top: 0.3rem;
+    }
+
+    /* CTA Section */
+    .cta-section {
+        background: var(--forest-deep);
+        padding: 6rem 2rem;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .cta-section::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle, rgba(212, 118, 79, 0.1) 0%, transparent 50%);
+        animation: rotate 30s linear infinite;
+    }
+
+    @keyframes rotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+    }
+
+    .cta-content {
+        max-width: 900px;
+        margin: 0 auto;
+        text-align: center;
+        position: relative;
+        z-index: 1;
+    }
+
+    .cta-content h2 {
+        font-family: 'DM Serif Display', serif;
+        font-size: 3.5rem;
+        color: var(--cream);
+        margin-bottom: 1.5rem;
+        font-weight: 400;
+    }
+
+    .cta-content p {
+        font-size: 1.3rem;
+        color: var(--sand);
+        margin-bottom: 3rem;
+        line-height: 1.7;
+    }
+
+    .cta-buttons {
+        display: flex;
+        gap: 1.5rem;
+        justify-content: center;
+    }
+
+    .btn-light {
+        background: var(--cream);
+        color: var(--forest-deep);
+        padding: 1.2rem 3rem;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s;
+        font-size: 1.05rem;
+        letter-spacing: 0.5px;
+    }
+
+    .btn-light:hover {
+        background: var(--terracotta);
+        color: var(--white);
+        transform: translateY(-3px);
+        box-shadow: 0 15px 40px rgba(212, 118, 79, 0.4);
+    }
+
+    /* Footer */
+    footer {
+        background: var(--charcoal);
+        color: var(--sand);
+        padding: 5rem 2rem 2rem;
+    }
+
+    .footer-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: 4rem;
+        margin-bottom: 3rem;
+    }
+
+    .footer-about h3 {
+        font-family: 'DM Serif Display', serif;
+        font-size: 2rem;
+        color: var(--cream);
+        margin-bottom: 1.5rem;
+        font-weight: 400;
+    }
+
+    .footer-about p {
+        line-height: 1.8;
+        margin-bottom: 1.5rem;
+    }
+
+    .footer-contact {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .footer-contact a {
+        color: var(--sage);
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+
+    .footer-contact a:hover {
+        color: var(--terracotta);
+    }
+
+    .footer-column h4 {
+        color: var(--cream);
+        margin-bottom: 1.5rem;
+        font-size: 1.1rem;
+        font-weight: 600;
+    }
+
+    .footer-links {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .footer-links a {
+        color: var(--sand);
+        text-decoration: none;
+        transition: color 0.3s;
+        font-size: 0.95rem;
+    }
+
+    .footer-links a:hover {
+        color: var(--terracotta);
+    }
+
+    .footer-bottom {
+        border-top: 1px solid rgba(122, 157, 140, 0.2);
+        padding-top: 2rem;
+        text-align: center;
+        color: var(--sage);
+        font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+        .hero {
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+        }
+
+        .services-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .why-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .testimonial-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .footer-container {
+            grid-template-columns: 1fr 1fr;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .nav-links {
+            display: none;
+        }
+
+        .hero-content h1 {
+            font-size: 2.5rem;
+        }
+
+        .hero-stats {
+            grid-template-columns: 1fr;
+        }
+
+        .services-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+        }
+
+        .hero-buttons {
+            flex-direction: column;
+        }
+
+        .cta-buttons {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .footer-container {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+```
+
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Baywood</div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#areas">Service Areas</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+            </ul>
+            <a href="tel:281-328-3665" class="nav-cta">281-328-3665</a>
+        </div>
+    </nav>
+
+```
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Protecting Texas Homes Since 1947</h1>
+        <p class="subtitle">Professional pest control and fumigation services for Crosby, Huffman, Highlands, Atascocita, and Kingwood. Fast, effective, guaranteed.</p>
+        
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-number">78</span>
+                <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">5K+</span>
+                <span class="stat-label">Happy Homes</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number">24hr</span>
+                <span class="stat-label">Response Time</span>
+            </div>
+        </div>
+
+        <div class="hero-buttons">
+            <a href="tel:281-328-3665" class="btn-primary">Get Free Quote</a>
+            <a href="#services" class="btn-secondary">Our Services</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <div class="hero-image-container">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600'%3E%3Crect fill='%232d5a4a' width='800' height='600'/%3E%3Ctext x='50%25' y='50%25' font-family='sans-serif' font-size='24' fill='%23f7f4ed' text-anchor='middle' dominant-baseline='middle'%3EProfessional Pest Control%3C/text%3E%3C/svg%3E" alt="Professional pest control service">
+            <div class="hero-badge">
+                <span class="hero-badge-number">★★★★★</span>
+                <div class="hero-badge-text">5.0 Google Rating</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section class="services" id="services">
+    <div class="section-header">
+        <div class="section-label">What We Do</div>
+        <h2 class="section-title">Complete Pest Solutions</h2>
+        <p class="section-description">From common household pests to termites and fumigation, we handle it all with expertise and care.</p>
+    </div>
+
+    <div class="services-grid">
+        <div class="service-card">
+            <div class="service-icon">🐜</div>
+            <h3 class="service-title">General Pest Control</h3>
+            <p class="service-description">Comprehensive treatment for ants, roaches, silverfish, and spiders. Safe for your family and pets.</p>
+            <a href="#" class="service-link">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🐭</div>
+            <h3 class="service-title">Rodent Control</h3>
+            <p class="service-description">Fast, humane removal and prevention. Same-day service available for urgent situations.</p>
+            <a href="#" class="service-link">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🔥</div>
+            <h3 class="service-title">Fire Ant Management</h3>
+            <p class="service-description">Specialized treatments to eliminate fire ant colonies and prevent painful stings.</p>
+            <a href="#" class="service-link">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🪲</div>
+            <h3 class="service-title">Termite Control</h3>
+            <p class="service-description">Free inspections and professional treatment to protect your biggest investment.</p>
+            <a href="#" class="service-link">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">⛺</div>
+            <h3 class="service-title">Tent Fumigation</h3>
+            <p class="service-description">Complete fumigation services for severe infestations. Licensed and experienced.</p>
+            <a href="#" class="service-link">Learn More →</a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">🏢</div>
+            <h3 class="service-title">Commercial Services</h3>
+            <p class="service-description">Customized pest management plans for businesses with flexible scheduling.</p>
+            <a href="#" class="service-link">Learn More →</a>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Section -->
+<section class="why-choose" id="about">
+    <div class="why-grid">
+        <div class="why-content">
+            <h2>Why Families Trust Baywood</h2>
+            
+            <div class="why-features">
+                <div class="feature">
+                    <div class="feature-icon">✓</div>
+                    <div class="feature-content">
+                        <h3>Licensed & Certified</h3>
+                        <p>Fully licensed in all pest control categories including fumigation. Our technicians are trained experts.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">✓</div>
+                    <div class="feature-content">
+                        <h3>Family & Pet Safe</h3>
+                        <p>We use proven, safe treatments that protect your loved ones while eliminating pests effectively.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">✓</div>
+                    <div class="feature-content">
+                        <h3>Satisfaction Guaranteed</h3>
+                        <p>We stand behind our work with warranties and guarantees. If pests return, so do we—free of charge.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">✓</div>
+                    <div class="feature-content">
+                        <h3>Local & Responsive</h3>
+                        <p>Based right here in Texas. We know local pests and provide fast, personalized service.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="why-image">
+            <div class="experience-badge">
+                <span class="experience-badge-years">78</span>
+                <div class="experience-badge-text">Years Strong</div>
+            </div>
+            <div class="why-image-main">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='600'%3E%3Crect fill='%237a9d8c' width='700' height='600'/%3E%3Ctext x='50%25' y='50%25' font-family='sans-serif' font-size='22' fill='%23ffffff' text-anchor='middle' dominant-baseline='middle'%3ETrusted Since 1947%3C/text%3E%3C/svg%3E" alt="Baywood team">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials" id="reviews">
+    <div class="testimonials-container">
+        <div class="section-header">
+            <div class="section-label">Reviews</div>
+            <h2 class="section-title" style="color: var(--forest-deep);">What Our Customers Say</h2>
+        </div>
+
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Carmen was amazing! Very knowledgeable about termites and explained everything clearly. She treated our house quickly and even fit us in earlier than scheduled. Highly recommend!"</p>
+                <div class="testimonial-author">Phyllis Rhodes</div>
+                <div class="testimonial-location">Crosby, TX</div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Switched from a nationwide company and couldn't be happier. Quick response, professional service, and genuinely friendly staff. They actually care about solving your pest problems."</p>
+                <div class="testimonial-author">Eva Martinez</div>
+                <div class="testimonial-location">Kingwood, TX</div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Clay was fantastic—super friendly and thorough. They explained everything before they started and answered all my questions. Fair pricing and excellent service!"</p>
+                <div class="testimonial-author">Krystle Friedrichs</div>
+                <div class="testimonial-location">Highlands, TX</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+    <div class="cta-content">
+        <h2>Ready for a Pest-Free Home?</h2>
+        <p>Get a free consultation and discover why thousands of Texas families trust Baywood Exterminating.</p>
+        <div class="cta-buttons">
+            <a href="tel:281-328-3665" class="btn-light">Call 281-328-3665</a>
+            <a href="/cdn-cgi/l/email-protection#0664677f7169696275676a637546607565647361752865696b" class="btn-secondary">Email Us</a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-about">
+            <h3>Baywood Exterminating</h3>
+            <p>Protecting homes and businesses in Southeast Texas since 1947. Licensed, insured, and dedicated to your satisfaction.</p>
+            <div class="footer-contact">
+                <a href="tel:281-328-3665">📞 281-328-3665</a>
+                <a href="/cdn-cgi/l/email-protection#8eeceff7f9e1e1eafdefe2ebfdcee8fdedecfbe9fda0ede1e3">✉️ <span class="__cf_email__" data-cfemail="d3b1b2aaa4bcbcb7a0b2bfb6a093b5a0b0b1a6b4a0fdb0bcbe">[email&#160;protected]</span></a>
+                <div>🕐 Mon-Fri: 8:00 AM - 5:00 PM</div>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h4>Services</h4>
+            <ul class="footer-links">
+                <li><a href="#">General Pest Control</a></li>
+                <li><a href="#">Rodent Control</a></li>
+                <li><a href="#">Fire Ant Management</a></li>
+                <li><a href="#">Termite Control</a></li>
+                <li><a href="#">Fumigation</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Service Areas</h4>
+            <ul class="footer-links">
+                <li><a href="#">Crosby, TX</a></li>
+                <li><a href="#">Huffman, TX</a></li>
+                <li><a href="#">Highlands, TX</a></li>
+                <li><a href="#">Atascocita, TX</a></li>
+                <li><a href="#">Kingwood, TX</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Company</h4>
+            <ul class="footer-links">
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Reviews</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <d
+```
